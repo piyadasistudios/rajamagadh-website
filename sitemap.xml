@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://piyadasistudios.github.io/rajamagadh-website/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://piyadasistudios.github.io/rajamagadh-website/" />
@@ -12,8 +12,44 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://piyadasistudios.github.io/rajamagadh-website/hi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://piyadasistudios.github.io/rajamagadh-website/" />
   </url>
-  <url><loc>https://piyadasistudios.github.io/rajamagadh-website/watch-teaser.html</loc></url>
-  <url><loc>https://piyadasistudios.github.io/rajamagadh-website/watch-cinematic.html</loc></url>
-  <url><loc>https://piyadasistudios.github.io/rajamagadh-website/watch-gameplay.html</loc></url>
-  <url><loc>https://piyadasistudios.github.io/rajamagadh-website/watch-short-cinematic.html</loc></url>
+  <url>
+    <loc>https://piyadasistudios.github.io/rajamagadh-website/watch-teaser.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://piyadasistudios.github.io/rajamagadh-website/media/teaser.jpg</video:thumbnail_loc>
+      <video:title>Raja Magadh — Official teaser</video:title>
+      <video:description>The throne at Rajagriha gives way to a rider, guards and a river landing. The teaser introduces the Witness and includes a scene marked as promotional artwork.</video:description>
+      <video:content_loc>https://piyadasistudios.github.io/rajamagadh-website/media/teaser.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://piyadasistudios.github.io/rajamagadh-website/watch-cinematic.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://piyadasistudios.github.io/rajamagadh-website/media/cinematic.jpg</video:thumbnail_loc>
+      <video:title>Raja Magadh — Cinematic trailer</video:title>
+      <video:description>The royal turban changes hands. From the court at Rajagriha to the Nanda reign, the cinematic follows the changing rulers of Magadha through Volume I.</video:description>
+      <video:content_loc>https://piyadasistudios.github.io/rajamagadh-website/media/cinematic.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://piyadasistudios.github.io/rajamagadh-website/watch-gameplay.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://piyadasistudios.github.io/rajamagadh-website/media/gameplay.jpg</video:thumbnail_loc>
+      <video:title>Raja Magadh — Gameplay trailer</video:title>
+      <video:description>Watch the player jump the waterfall, cross moored boats and take cover on Rathika’s moving chariot. The recording keeps the game’s on-screen controls and indicators visible.</video:description>
+      <video:content_loc>https://piyadasistudios.github.io/rajamagadh-website/media/gameplay.mp4</video:content_loc>
+      <video:duration>120</video:duration>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://piyadasistudios.github.io/rajamagadh-website/watch-short-cinematic.html</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lx0dEMLu0mY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Raja Magadh: Volume I | Official 36-Second Cinematic Trailer</video:title>
+      <video:description>See the rise of ancient Magadha, from its early rulers to the Nanda dynasty, in this 36-second AI-assisted cinematic based on approved game artwork. Not actual gameplay footage.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/lx0dEMLu0mY</video:player_loc>
+      <video:duration>36</video:duration>
+    </video:video>
+  </url>
 </urlset>
